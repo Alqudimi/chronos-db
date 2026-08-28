@@ -1,0 +1,4 @@
+nohup: ignoring input
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+[1m[92m     Running[0m `target/debug/chronos-core`
+[2m2026-08-28T07:09:24.481273Z[0m [32m INFO[0m [2mchronos_core[0m[2m:[0m ChronosDB listening on 0.0.0.0:8080
